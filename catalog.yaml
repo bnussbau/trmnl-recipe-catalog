@@ -997,6 +997,32 @@ baszert-trmnl-theme-park-wait-times:
   author_bio:
     description: 'Theme Park Wait Times: live queue times for 140 parks, drawn as a pixel roller coaster. A TRMNL plugin.'
     homepage: null
+baszert-trmnl-tideline:
+  name: Tideline
+  trmnlp:
+    id: 504474
+    repo: 'https://github.com/Baszert/trmnl-tideline'
+    zip_url: 'https://github.com/Baszert/trmnl-tideline/archive/refs/heads/main.zip'
+    zip_entry_path: null
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/7u65bviozaj0u9ww5aip72109tya'
+  screenshot_url: null
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: Baszert
+  funding: {  }
+  author_bio:
+    category: 'environment,travel'
+    github_url: 'https://github.com/Baszert/trmnl-tideline'
+    description: "The tide where you live, as a wave across your screen with a little boat on today's water level. High and low water, sea temperature and waves, and two weeks of spring and neap tides. Official predictions from Rijkswaterstaat and NOAA, and computed from over 3,000 tide gauges everywhere else. In 12 languages."
+    email_address: trmnl@achtnegen.nl
+    learn_more_url: 'https://doi.pangaea.de/10.1594/PANGAEA.951610'
 baszert-trmnl-wild-this-week:
   name: 'Wild This Week'
   trmnlp:
@@ -1849,8 +1875,8 @@ blueset-wsdot:
   license: MIT
   byos:
     byos_laravel:
-      compatibility: null
-      compatibility_note: null
+      compatibility: false
+      compatibility_note: 'Transform fails'
       min_version: null
       renderer: null
   author:
@@ -2014,9 +2040,10 @@ bnussbau-trmnl-orf-news:
   license: MIT
   byos:
     byos_laravel:
-      compatibility: false
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
+      renderer: null
   author:
     github: bnussbau
   funding:
@@ -2618,7 +2645,7 @@ excusemi-comic-book-covers-plugin:
   byos:
     byos_laravel:
       compatibility: false
-      compatibility_note: null
+      compatibility_note: 'Webservice not accessible to BYOS'
       min_version: null
       renderer: null
   author:
@@ -2695,9 +2722,9 @@ excusemi-payment-qr:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
       renderer: null
   author:
     github: ExcuseMi
@@ -2792,9 +2819,9 @@ excusemi-trmnl-comic-library-plugin:
   license: MIT
   byos:
     byos_laravel:
-      compatibility: false
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
       renderer: null
   author:
     github: ExcuseMi
@@ -3408,9 +3435,10 @@ excusemi-trmnl-word-search-plugin:
   license: MIT
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
+      renderer: null
   author:
     github: ExcuseMi
   funding: {  }
@@ -4263,9 +4291,9 @@ jerremyng-trmnl-sg-bus:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
       renderer: null
   author:
     github: jerremyng
@@ -4659,9 +4687,9 @@ kenken64-promptink:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
       renderer: null
   author:
     github: kenken64
@@ -4828,9 +4856,10 @@ lanrat-beware-of-toddler:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: false
-      compatibility_note: 'XML not yet supported'
-      min_version: null
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
   author:
     github: lanrat
   funding: {  }
@@ -4993,9 +5022,10 @@ lanrat-litterbox-comics:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
+      renderer: null
   author:
     github: lanrat
   funding: {  }
@@ -5041,9 +5071,9 @@ lanrat-maker-world:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
       renderer: null
   author:
     github: lanrat
@@ -5065,9 +5095,10 @@ lanrat-nasa-image-of-the-day:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
+      renderer: null
   author:
     github: lanrat
   funding: {  }
@@ -5278,7 +5309,7 @@ macusercom-trmnl-evo-fitness-occupancy:
     zip_url: 'https://github.com/Macusercom/TRMNL-EVO-Fitness-Occupancy/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: null
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/6ptu9lhqihbym3t9w7z35uig7zot'
   screenshot_url: 'https://raw.githubusercontent.com/Macusercom/TRMNL-EVO-Fitness-Occupancy/main/images/image1.png'
   license: MIT
   byos:
@@ -5291,8 +5322,10 @@ macusercom-trmnl-evo-fitness-occupancy:
     github: Macusercom
   funding: {  }
   author_bio:
-    description: "TRMNL plugin showing the live occupancy of your EVO Fitness gym in Austria, Germany or Switzerland: headcount, today's time slots, the quietest slot ahead and tomorrow's forecast. Unofficial, not affiliated with EVO Fitness."
-    homepage: ''
+    category: 'sports,life'
+    description: 'Shows how busy your EVO Fitness gym is right now: live headcount, today''s occupancy per time slot, the quietest slot still ahead and tomorrow''s forecast. Works for EVO gyms in Austria, Germany and Switzerland (German gyms: live occupancy only, EVO publishes no usable time-slot data for them; their percentage is based on a capacity of 35 places that EVO reports for every German gym, so it can exceed 100%, while the headcount is correct).<br/><br/>The chart compares the time slots of the day: finished slots, the running one and a forecast, which EVO bases on the same weekday of the last two weeks. Display text is available in German, English and French.<br/><br/>To show several gyms on one screen, add the plugin once per gym and combine the instances in a Mashup.<br/><br/>Unofficial plugin by <a class="underline" href="https://github.com/Macusercom" target="_blank">Macusercom</a>, not affiliated with EVO Fitness. Data from EVO''s public occupancy pages, e.g. <a class="underline" href="https://visits.evofitness.at" target="_blank">visits.evofitness.at</a>.'
+    github_url: 'https://github.com/Macusercom/TRMNL-EVO-Fitness-Occupancy'
+    learn_more_url: 'https://visits.evofitness.at'
 macusercom-trmnl-pollen-information-austria:
   name: 'Pollen Information Austria'
   trmnlp:
@@ -5355,9 +5388,9 @@ martin2097-trmnl-beautiful-rss-news:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
-      compatibility_note: null
-      min_version: null
+      compatibility: true
+      compatibility_note: 'Requires Transform runner: Python'
+      min_version: 0.51.0
       renderer: null
   author:
     github: martin2097
@@ -5384,9 +5417,9 @@ martin2097-trmnl-holidays-multiplied:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
       renderer: null
   author:
     github: martin2097
@@ -5634,6 +5667,30 @@ michaelkurath-todays-repair-trmnl:
     description: "Today's Repair counters the doom feed with a random, source-backed example of something people repaired, reduced, or protected. Each entry adds context and an honest caveat: progress, not perfection."
     github_url: 'https://github.com/michaelkurath/todays-repair-trmnl'
     learn_more_url: 'https://michaelkurath.github.io/todays-repair-trmnl/'
+michaelkurath-trmnl-built:
+  name: BUILT
+  trmnlp:
+    id: 543792
+    repo: 'https://github.com/michaelkurath/TRMNL-BUILT'
+    zip_url: 'https://github.com/michaelkurath/TRMNL-BUILT/archive/refs/heads/main.zip'
+    zip_entry_path: null
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/goc18rrd6cqbx4979vzvfp5773jy'
+  screenshot_url: null
+  license: Unknown
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: michaelkurath
+  funding: {  }
+  author_bio:
+    category: 'custom,education'
+    description: 'An illustrated exhibit about the engineering decisions behind completed landmarks and infrastructure.'
+    github_url: 'https://github.com/michaelkurath/TRMNL-BUILT'
 michaelkurath-trmnl-built-broken:
   name: 'Built & Broken'
   trmnlp:
@@ -5760,6 +5817,30 @@ michaelkurath-trmnl-low-expectations:
       Choose English or German. The calendar includes 365 paired entries and shows the same entry throughout your local day, even if you refresh it again. The sequence continues through New Year and leap days, then repeats after 365 days.
       The design adapts to Full, Half Horizontal, Half Vertical, and Quadrant layouts on TRMNL OG and X, including portrait. Everything is included in the plugin: no quote service, API key, or external account is needed. Created by Michael Kurath.
     github_url: 'https://github.com/michaelkurath/TRMNL-Low-Expectations'
+michaelkurath-trmnl-never-the-same:
+  name: 'Never the Same'
+  trmnlp:
+    id: 543559
+    repo: 'https://github.com/michaelkurath/TRMNL-Never-the-Same'
+    zip_url: 'https://github.com/michaelkurath/TRMNL-Never-the-Same/archive/refs/heads/main.zip'
+    zip_entry_path: null
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/77yhbef3upv54ustwvlwzb5gtukh'
+  screenshot_url: 'https://raw.githubusercontent.com/michaelkurath/TRMNL-Never-the-Same/main/Never_the_Same_Preview.png'
+  license: Unknown
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: michaelkurath
+  funding: {  }
+  author_bio:
+    category: 'art,images'
+    github_url: 'https://github.com/michaelkurath/TRMNL-Never-the-Same'
+    description: '<p>Never the Same turns your TRMNL into a rotating gallery of generative abstract art. Orbital Geometry plays with rings and intersecting shapes, Constructivist arranges bold geometric forms, and Strata builds compositions from layered bands, Flow Fields sweeps ribbons across the display, Topographic draws nested contours, and Organic Growth traces stems and leaves. The artwork is composed separately for landscape and portrait on TRMNL Frame.</p> <p>Choose a style or let Rotating Gallery cycle through all six. Pick a palette, including Ink for monochrome, and choose Balanced or Layered detail. A new edition is generated daily or each Monday in your local time zone. Refreshing with the same settings during an edition keeps the same composition. An optional personal seed gives you a reproducible variation.</p> <p>The recipe uses a hosted artwork API by default. To self-host, deploy the API from the GitHub repository and enter its hostname in Artwork API hostname.</p>'
 michaelkurath-trmnl-no:
   name: NO.
   trmnlp:
@@ -6431,18 +6512,20 @@ resend-resend-trmnl-plugin:
 rishikeshsreehari-trmnl-goatcounter:
   name: GoatCounter
   trmnlp:
-    id: '228787'
+    id: 228787
     repo: 'https://github.com/rishikeshsreehari/trmnl-goatcounter'
     zip_url: 'https://github.com/rishikeshsreehari/trmnl-goatcounter/archive/refs/heads/main.zip'
+    zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/75ef96xu53cko3a1mfuy7lj7puxz'
   screenshot_url: null
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
+      compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.51.0
+      renderer: null
   author:
     github: rishikeshsreehari
   funding: {  }
@@ -6548,8 +6631,8 @@ rishikeshsreehari-trmnl-webmention:
   license: Unknown
   byos:
     byos_laravel:
-      compatibility: null
-      compatibility_note: null
+      compatibility: false
+      compatibility_note: 'OAuth not yet supported'
       min_version: null
       renderer: null
   author:
@@ -6953,6 +7036,30 @@ saious119-trmnl-manga-of-the-day:
     github: Saious119
   funding: {  }
   author_bio: {  }
+samporter14-ann-arbor-bus-arrivals:
+  name: 'Ann Arbor Bus Arrivals'
+  trmnlp:
+    id: 540490
+    repo: 'https://github.com/samporter14/trmnl-plugins'
+    zip_url: 'https://github.com/samporter14/trmnl-plugins/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-plugins-main/ann-arbor-bus-arrivals
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/m2f2k2wurggpe5zbqqpmmcy8eewb'
+  screenshot_url: 'https://raw.githubusercontent.com/samporter14/trmnl-plugins/main/ann-arbor-bus-arrivals/previews/trmnl-x-full.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: samporter14
+  funding: {  }
+  author_bio:
+    category: travel
+    github_url: 'https://github.com/samporter14'
+    description: 'Real-time bus arrival predictions for Ann Arbor / Ypsilanti (AAATA, TheRide). Enter one to four stop IDs to see the next buses on each route serving those stops, shown as clock times with the time the prediction was made. Unofficial; not affiliated with or endorsed by AAATA. Transit scheduling, geographic, and real-time data provided by permission of AAATA/TheRide.'
 samumatic-trmnl-moonrise:
   name: 'Moonrise & Moonset'
   trmnlp:
@@ -8446,6 +8553,31 @@ thecapypara-trmnl-wingspan:
       This plugin is powered by <a href="https://navarog.github.io/wingsearch/" target="_blank">Wingsearch</a>.
     category: 'entertainment,games'
     github_url: 'https://github.com/theCapypara/trmnl-wingspan'
+thefinkus-weather-window:
+  name: 'Weather Window'
+  trmnlp:
+    id: 537108
+    repo: 'https://github.com/thefinkus/trmnl-weather-window'
+    zip_url: 'https://github.com/thefinkus/trmnl-weather-window/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-weather-window-main/trmnl
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/3vlx62otvji3kn32hqpss1gd0jv9'
+  screenshot_url: null
+  license: Unknown
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: thefinkus
+  funding: {  }
+  author_bio:
+    category: 'environment,art'
+    description: 'A view of the world outside your window, picked for the next few hours: a wet street at night, fog over a field, first light on the hills. Two lines underneath. The first says what is coming ("Dry until 12:00, then rain."), the second gives you something to do with it ("Put the kettle on."). Top left: your place, the day, high and low. Top right: tomorrow.<br/>It is there for the mood, and often it tells you what you need to know. The picture stays while the weather holds, so the screen is still right an hour later.<br/>Setup: search for your city, address or postcode and pick it from the list. The corner shows your town; type a place name to show something else. Choose Celsius or Fahrenheit and the clock style.<br/>Photographs: Unsplash, credits in the repository. Forecast: Open-Meteo. Town names: GeoNames (CC BY 4.0). Type: Fraunces.<br/>Made by thefinkus'
+    github_url: 'https://github.com/thefinkus/trmnl-weather-window'
+    learn_more_url: 'https://open-meteo.com'
 thepeopleseason-din-time-weather:
   name: 'DIN Time 風'
   trmnlp:
