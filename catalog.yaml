@@ -2322,6 +2322,106 @@ caweis-victron:
     description: 'A Victron VRM dashboard for TRMNL. Battery, solar, load, grid, weather, temperatures, and tank levels, rendered from your own installation. Deploy the Worker and point it at your VRM (setup guide linked below).'
     github_url: 'https://github.com/caweis/victron-trmnl'
     email_address: chris@rigsense.app
+charlesbine-better-battery:
+  name: 'Better Battery'
+  trmnlp:
+    id: 217763
+    repo: 'https://github.com/charlesbine/trmnl-plugins'
+    zip_url: 'https://github.com/charlesbine/trmnl-plugins/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-plugins-main/better-battery
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/e950d4cbbdnhetbwj8uknyzc90iy'
+  screenshot_url: 'https://raw.githubusercontent.com/charlesbine/trmnl-plugins/main/better-battery/images/full.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: charlesbine
+  funding: {  }
+  author_bio:
+    category: 'analytics,productivity'
+    description: "Your TRMNL's battery level at a glance, with an optional percentage readout. Report bugs, request features or contribute a pull request on GitHub."
+    github_url: 'https://github.com/metaember/trmnl-plugins/tree/main/better-battery'
+    learn_more_url: 'https://github.com/metaember/trmnl-plugins/blob/main/better-battery/README.md'
+charlesbine-llm-benchmark-leaders:
+  name: 'LLM Benchmark Leaders'
+  trmnlp:
+    id: 101445
+    repo: 'https://github.com/charlesbine/trmnl-plugins'
+    zip_url: 'https://github.com/charlesbine/trmnl-plugins/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-plugins-main/llm-benchmark-leaders
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/9s2s8hnx3vv4br7035ghxm5xzngz'
+  screenshot_url: 'https://raw.githubusercontent.com/charlesbine/trmnl-plugins/main/llm-benchmark-leaders/images/full.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: charlesbine
+  funding: {  }
+  author_bio:
+    category: 'programming,productivity'
+    description: 'Compare leading LLMs on individual benchmarks, or rotate benchmarks daily. Report bugs, request features or contribute a pull request on GitHub.'
+    learn_more_url: 'https://github.com/metaember/trmnl-plugins/blob/main/llm-benchmark-leaders/README.md'
+    github_url: 'https://github.com/metaember/trmnl-plugins/tree/main/llm-benchmark-leaders'
+charlesbine-openrouter-drops:
+  name: 'OpenRouter Drops'
+  trmnlp:
+    id: 533527
+    repo: 'https://github.com/charlesbine/trmnl-plugins'
+    zip_url: 'https://github.com/charlesbine/trmnl-plugins/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-plugins-main/openrouter-drops
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/n6lb4hcgj5lt3cbrzm3v80n3vsfm'
+  screenshot_url: 'https://raw.githubusercontent.com/charlesbine/trmnl-plugins/main/openrouter-drops/images/full.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: charlesbine
+  funding: {  }
+  author_bio:
+    category: 'programming,news'
+    description: 'Browse OpenRouter models by newest listing, blended token cost or context size. Filter by model type and listing age, and choose an input/output mix. No API key required. Prices are catalog rates, not a total usage quote. Report bugs, request features or contribute a pull request on GitHub.'
+    github_url: 'https://github.com/metaember/trmnl-plugins/tree/main/openrouter-drops'
+    learn_more_url: 'https://github.com/metaember/trmnl-plugins/blob/main/openrouter-drops/README.md'
+charlesbine-space-terminal:
+  name: 'Space Terminal'
+  trmnlp:
+    id: 539341
+    repo: 'https://github.com/charlesbine/trmnl-plugins'
+    zip_url: 'https://github.com/charlesbine/trmnl-plugins/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-plugins-main/space-terminal
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/n0w47wthcytt1c4eb8ti94p1k017'
+  screenshot_url: 'https://raw.githubusercontent.com/charlesbine/trmnl-plugins/main/space-terminal/docs/screenshots/mission-brief.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: 'Require HTTP Transform Provider'
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: charlesbine
+  funding: {  }
+  author_bio:
+    category: 'art,entertainment'
+    description: 'A fictional spaceport for your e-paper display. Check in for a flight, read the departure board, monitor ship systems, get a mission or docking assignment, intercept a signal, or survey the surface of a moon. Pick a screen or let them rotate daily.'
+    email_address: trmnl@chrls.io
+    learn_more_url: 'https://github.com/metaember/trmnl-plugins/blob/main/space-terminal/README.md'
 coffindeliveryservice-this-day-in-horror:
   name: 'This Day in Horror'
   trmnlp:
@@ -2559,6 +2659,32 @@ dsoklic-trmnl-lpp-timetable:
     description: "Displays a station's timetable for LPP buses in Ljubljana, Slovenia."
     github_url: 'https://github.com/dsoklic/TRMNL-LPP-timetable'
     category: 'custom,travel'
+ebonybirch-trmnl-tempest-enhanced:
+  name: 'Tempest Enhanced'
+  trmnlp:
+    id: 520849
+    repo: 'https://github.com/EbonyBirch/trmnl-tempest-enhanced'
+    zip_url: 'https://github.com/EbonyBirch/trmnl-tempest-enhanced/archive/refs/heads/main.zip'
+    zip_entry_path: null
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/c38fo0uzjptix94zfb40ibn99k2f'
+  screenshot_url: null
+  license: NOASSERTION
+  byos:
+    byos_laravel:
+      compatibility: false
+      compatibility_note: 'Field type "plugin_instance_select" not yet supported'
+      min_version: null
+      renderer: null
+  author:
+    github: EbonyBirch
+  funding: {  }
+  author_bio:
+    category: 'environment,nature'
+    description: "Tempest Enhanced brings detailed readings from your Tempest weather station to TRMNL OG and X, with full-screen and mashup layouts for a quick view of current conditions and the next two days. See temperature, humidity, wind gusts and direction, sunrise and sunset, forecast highs and lows, UV index, and precipitation information. Choose sea-level or station pressure in four units, with a trend indicator, and switch the secondary temperature between feels-like, wet-bulb temperature, and wet-bulb globe temperature when available.<br/><br/>Optional readings add solar radiation, brightness, or recent lightning activity with the last strike time, distance, and one-hour and three-hour counts. Combined readings depend on the layout; see the README for details. Separate footer controls let you adjust OG and X independently.<br/><br/>To get started, configure the official Tempest Weather Station plugin and keep it active in a playlist or mashup. Select that instance under Tempest data source, save, and refresh both plugins. No separate Tempest API token is required. Readings depend on the native source, and lightning is hidden when activity is stale or unavailable.<br/><br/>Created by EbonyBirch, using TRMNL's native Tempest data and localization. Find setup instructions, source code, and issue reporting in the linked GitHub project."
+    email_address: usetrmnl@aomi.pl
+    github_url: 'https://github.com/EbonyBirch/trmnl-tempest-enhanced'
+    learn_more_url: 'https://github.com/EbonyBirch/trmnl-tempest-enhanced'
 ericrogerstechnology-applytics-trmnl:
   name: Applytics
   trmnlp:
@@ -7068,8 +7194,8 @@ samumatic-trmnl-moonrise:
     zip_url: 'https://github.com/samumatic/trmnl-moonrise/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: null
-  screenshot_url: null
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/1ntne27ju29bclgiiwnfaj402tli'
+  screenshot_url: 'https://raw.githubusercontent.com/samumatic/trmnl-moonrise/main/docs/full.png'
   license: MIT
   byos:
     byos_laravel:
@@ -7081,8 +7207,9 @@ samumatic-trmnl-moonrise:
     github: samumatic
   funding: {  }
   author_bio:
-    description: 'Moonrise & Moonset: moon phase, moonrise and moonset for your location on TRMNL e-paper displays'
-    homepage: null
+    category: 'nature,environment'
+    github_url: 'https://github.com/samumatic/trmnl-moonrise'
+    description: 'Shows when the moon rises and sets today at your location, with the moon drawn in its current phase. A bar across the day shows when the moon is up and when it is night. The full view adds the next full and new moon and moonrise and moonset for the coming week. Works in the far north and south too. German or English, 24-hour or 12-hour times.<br><br>The moon is computed in the plugin after Meeus, <i>Astronomical Algorithms</i>, and checked against the <a href="https://aa.usno.navy.mil/data/RS_OneDay" class="underline" target="_blank">US Naval Observatory</a> to the minute. Sunrise and sunset: <a href="https://open-meteo.com/" class="underline" target="_blank">Weather data by Open-Meteo.com</a> (CC BY 4.0).<br><br>Source code and bug reports: <a href="https://github.com/samumatic/trmnl-moonrise" class="underline" target="_blank">GitHub</a>'
 samumatic-trmnl-vikunja:
   name: 'Vikunja Tasks'
   trmnlp:
@@ -7447,7 +7574,7 @@ spvyerra-today-calendar:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: null
+      min_version: 0.49.0
       renderer: null
   author:
     github: spvyerra
@@ -8322,6 +8449,31 @@ taichikuji-trmnl:
     description: 'Turn HTTP status codes into a small surprise on your TRMNL. HTTP Pets pairs a randomly selected status code with an animal image, making familiar messages such as 200 OK, 404 Not Found or 502 Bad Gateway a little more fun to see. <br/><br/> Pick cats, dogs, ducks, goats or fish, or choose All to mix the available animal sources. Images come from HTTP Cats, httpcats.com, HTTP Dogs, HTTP Goats, HTTP Ducks and HTTP Fish. <br/><br/> The plugin chooses a new image on refresh, approximately every 15 minutes, and supports all four TRMNL layout sizes. <br/><br/> No account, login or API key is required. A playful desk display for developers, people learning HTTP and anyone who likes animals. Created by Ivan Perez.'
     github_url: 'https://github.com/taichikuji/trmnl-http-pets-plugin'
     learn_more_url: 'https://github.com/taichikuji/trmnl-http-pets-plugin/tree/main/TRMNL#setup'
+taichikuji-trmnl-arc-raiders-plugin:
+  name: 'ARC Raiders: Map Events'
+  trmnlp:
+    id: 542750
+    repo: 'https://github.com/taichikuji/trmnl-arc-raiders-plugin'
+    zip_url: 'https://github.com/taichikuji/trmnl-arc-raiders-plugin/archive/refs/heads/main.zip'
+    zip_entry_path: null
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/o8c7452wvbzv6qmhzbm052p8bx3e'
+  screenshot_url: null
+  license: Unknown
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: taichikuji
+  funding: {  }
+  author_bio:
+    category: games
+    github_url: 'https://github.com/taichikuji/trmnl-arc-raiders-plugin'
+    learn_more_url: 'https://github.com/taichikuji/trmnl-arc-raiders-plugin/tree/main/TRMNL#setup'
+    description: 'Plan your next run in ARC Raiders with a glance at current and upcoming map conditions. The screen shows which events are active now, what starts next and when each condition begins or ends. <br/><br/> Choose the matchmaking region that matches your game sessions: Europe, North America, Brazil, East Asia or Oceania. Start and end times follow your TRMNL account time zone, and compact layouts put active events first so you can recognize the current situation quickly. <br/><br/> The schedule is provided by MetaForge, while event symbols and logo artwork come from the official ARC Raiders map conditions page. <br/><br/> No game account or API key is required. This is an unofficial community recipe and is not affiliated with Embark Studios or MetaForge. Created by Ivan Perez.'
 taichikuji-trmnl-atmosphere:
   name: 'Atmosphere Weather'
   trmnlp:
