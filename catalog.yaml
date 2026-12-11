@@ -805,7 +805,7 @@ bastronautik-trmnl-triangles-art:
     zip_url: 'https://github.com/Bastronautik/trmnl-triangles-art/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/y2s63f8nm1ctvly0xecy9fqg4bmq'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/9ix2mngc3i76cee938ej3oboygh9'
   screenshot_url: null
   license: Unknown
   byos:
@@ -830,7 +830,7 @@ baszert-trmnl-daycast:
     zip_url: 'https://github.com/Baszert/trmnl-daycast/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/pebgdhnbbq4iavlynfgxyvub2qlh'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/uzi6b26zcz59z57ns76ncnngdb8n'
   screenshot_url: null
   license: MIT
   byos:
@@ -855,7 +855,7 @@ baszert-trmnl-daydial:
     zip_url: 'https://github.com/Baszert/trmnl-daydial/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/0uo0u4eeyq6dp0n0p5clxfnjw53x'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/ko1keymp76b8fyp2qociavbopzwj'
   screenshot_url: null
   license: MIT
   byos:
@@ -881,8 +881,8 @@ baszert-trmnl-flyover:
     zip_url: 'https://github.com/Baszert/trmnl-flyover/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/jnmzg23bcxib0gw2uz3lahwu1221'
-  screenshot_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/kchbi8om4sp7qk6psp4exvi51fey'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/xluqw5um8oret5tpx3642mewdymu'
+  screenshot_url: null
   license: MIT
   byos:
     byos_laravel:
@@ -906,7 +906,7 @@ baszert-trmnl-loot-drop:
     zip_url: 'https://github.com/Baszert/trmnl-loot-drop/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/0k2h0u1ohb93zqldneqjekhogxmo'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/qwxp38pce21vtki113emez75zf7y'
   screenshot_url: null
   license: MIT
   byos:
@@ -931,7 +931,7 @@ baszert-trmnl-moonface:
     zip_url: 'https://github.com/Baszert/trmnl-moonface/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/qebyddqy6q5j7tudlpr665lms8ts'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/am829dmx53bi2fgcecwn0qbwgrcl'
   screenshot_url: null
   license: MIT
   byos:
@@ -956,8 +956,8 @@ baszert-trmnl-nightclock:
     zip_url: 'https://github.com/Baszert/trmnl-nightclock/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/hz41ebo90v3obaz3yf9wmj5vl4dk'
-  screenshot_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/vgh47z9h90vrbpgs87upanluhrxq'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/zeffwus2xni5fyo0s0jar8ul2vv7'
+  screenshot_url: null
   license: MIT
   byos:
     byos_laravel:
@@ -1031,7 +1031,7 @@ baszert-trmnl-wild-this-week:
     zip_url: 'https://github.com/Baszert/trmnl-wild-this-week/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/494zmfsgv9o2ocw4b5cbi03yz5ow'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/it2aulyufae1lffa22selhgb57vx'
   screenshot_url: null
   license: MIT
   byos:
@@ -6025,7 +6025,7 @@ michaelkurath-trmnl-unseen:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/wmzk183eq5m0o6zu3x52kwufkett'
-  screenshot_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/23zag6i15sjt7hmqu6dwzjqbu5se'
+  screenshot_url: null
   license: NOASSERTION
   byos:
     byos_laravel:
@@ -6242,7 +6242,7 @@ nikokoren-downstream:
     zip_entry_path: downstream-main/recipe
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/wagif4xbmm0xuqy56bj5f21vqng7'
-  screenshot_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/o7k96hbichyntv3tg8d1lpcco2m2'
+  screenshot_url: null
   license: Unknown
   byos:
     byos_laravel:
