@@ -7432,6 +7432,31 @@ spravodaj-trmnl-when-is-keynote:
     email_address: spravodaj@madaj.net
     github_url: 'https://github.com/spravodaj/TRMNL-When-Is-Keynote/'
     category: 'calendar,news'
+spvyerra-today-calendar:
+  name: 'Today: Calendar'
+  trmnlp:
+    id: null
+    repo: 'https://github.com/spvyerra/trmnl-widgets'
+    zip_url: 'https://github.com/spvyerra/trmnl-widgets/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-widgets-main/today-calendar
+    version: main
+  logo_url: null
+  screenshot_url: 'https://raw.githubusercontent.com/spvyerra/trmnl-widgets/main/today-calendar/screenshot.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: null
+      renderer: null
+  author:
+    github: spvyerra
+  funding: {  }
+  author_bio:
+    category: 'calendar,life'
+    description: 'Today and the days ahead from any iCal feed (Google Calendar etc.). Merge multiple feeds, dark/light theme, all four screen layouts.'
+    github_url: 'https://github.com/spvyerra/trmnl-widgets'
+    learn_more_url: 'https://github.com/spvyerra/trmnl-widgets/tree/main/today-calendar'
 sriniketh-trmnl-plugin-whos-that-pokemon:
   name: "Who's That Pokémon?"
   trmnlp:
