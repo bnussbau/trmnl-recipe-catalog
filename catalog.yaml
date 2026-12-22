@@ -982,7 +982,7 @@ baszert-trmnl-theme-park-wait-times:
     zip_url: 'https://github.com/Baszert/trmnl-theme-park-wait-times/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: null
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/nosu2jmg7s5trqh5liaxxl9mn575'
   screenshot_url: null
   license: MIT
   byos:
@@ -995,8 +995,10 @@ baszert-trmnl-theme-park-wait-times:
     github: Baszert
   funding: {  }
   author_bio:
-    description: 'Theme Park Wait Times: live queue times for 140 parks, drawn as a pixel roller coaster. A TRMNL plugin.'
-    homepage: null
+    category: 'games,travel'
+    github_url: 'https://github.com/Baszert/trmnl-theme-park-wait-times'
+    description: 'Live wait times for 140 theme parks. See which rides have the longest queues, how busy the park is, how long it stays open, and what a guest in the line thinks about it. A closed park shows when the gates open instead.<br><br>Pick your park in the settings. No account, no keys.<br><br>Data: <a href="https://queue-times.com">Powered by Queue-Times.com</a> (waits) and <a href="https://themeparks.wiki">ThemeParks.wiki</a> (opening hours). Pixel font by Qimplef (CC BY-SA 3.0).'
+    email_address: trmnl@achtnegen.nl
 baszert-trmnl-tideline:
   name: Tideline
   trmnlp:
@@ -5752,7 +5754,7 @@ michaelkurath-never-built:
     zip_url: 'https://github.com/michaelkurath/Never-Built/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/til3i5oypckmirvios8qdirg1a1u'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/hheoa7ny7qwk72gv5q017fcawn4y'
   screenshot_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/wvs4aea4uel86shpodeyzrh48b3l'
   license: NOASSERTION
   byos:
@@ -5876,7 +5878,7 @@ michaelkurath-trmnl-goodbye:
     zip_url: 'https://github.com/michaelkurath/TRMNL-Goodbye/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/pthkh8fous9qdekc5cbh3bpb696g'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/cbki17cukwv5xhlpwcxxi45cpqf7'
   screenshot_url: null
   license: NOASSERTION
   byos:
@@ -6000,7 +6002,7 @@ michaelkurath-trmnl-still-here:
     zip_url: 'https://github.com/michaelkurath/TRMNL-Still-Here/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/igm1bly00o4osc6256zxslkm92oj'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/9xe7gmhdycdcf0qb0qo09uw44a0t'
   screenshot_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/hdepeqiv2uyzu985uuquxl9bbzea'
   license: NOASSERTION
   byos:
@@ -8317,7 +8319,7 @@ sun-film-guide:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/1l307xn4v255wn15gprypuv6wxy6'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/film-guide.png'
+  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/media/branch/main/previews/german-film-guide.png'
   license: Unlicense
   byos:
     byos_laravel:
@@ -8375,7 +8377,7 @@ sun-toki-pona:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/7n86h1msiftd6joddi31r80yqqoz'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/toki-pona.png'
+  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/media/branch/main/previews/random-toki-pona-word.png'
   license: Unlicense
   byos:
     byos_laravel:
@@ -8404,7 +8406,7 @@ sun-weather-graph:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/90lk3vad2tzx2vfnt3b6jqnpdsqr'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/weather-graph.png'
+  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/media/branch/main/previews/temperature-graph.png'
   license: Unlicense
   byos:
     byos_laravel:
@@ -8432,7 +8434,7 @@ taichikuji-trmnl:
     zip_url: 'https://github.com/taichikuji/trmnl-http-pets-plugin/archive/refs/heads/main.zip'
     zip_entry_path: trmnl-http-pets-plugin-main/TRMNL
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/lqqvu9921xhc9l8wll93f8r0rl5y'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/a3w2holmwlst4s6j8t0lh542dheh'
   screenshot_url: 'https://raw.githubusercontent.com/taichikuji/trmnl-http-pets-plugin/main/TRMNL/media/preview_full.webp'
   license: NOASSERTION
   byos:
@@ -8446,7 +8448,7 @@ taichikuji-trmnl:
   funding: {  }
   author_bio:
     category: 'programming,humor'
-    description: 'Turn HTTP status codes into a small surprise on your TRMNL. HTTP Pets pairs a randomly selected status code with an animal image, making familiar messages such as 200 OK, 404 Not Found or 502 Bad Gateway a little more fun to see. <br/><br/> Pick cats, dogs, ducks, goats or fish, or choose All to mix the available animal sources. Images come from HTTP Cats, httpcats.com, HTTP Dogs, HTTP Goats, HTTP Ducks and HTTP Fish. <br/><br/> The plugin chooses a new image on refresh, approximately every 15 minutes, and supports all four TRMNL layout sizes. <br/><br/> No account, login or API key is required. A playful desk display for developers, people learning HTTP and anyone who likes animals. Created by Ivan Perez.'
+    description: 'Turn HTTP status codes into a small surprise on your TRMNL. HTTP Pets pairs a randomly selected status code with an animal image, making familiar messages such as 200 OK, 404 Not Found or 502 Bad Gateway a little more fun to see. <br/><br/> Pick cats, dogs, ducks, goats or fish, or choose All to mix the available animal sources. Images come from HTTP Cats, httpcats.com, HTTP Dogs, HTTP Goats, HTTP Ducks and HTTP Fish. <br/><br/> The plugin chooses a new image on refresh, approximately every 2 hours, and supports all four TRMNL layout sizes. <br/><br/> No account, login or API key is required. A playful desk display for developers, people learning HTTP and anyone who likes animals. Created by Ivan Perez.'
     github_url: 'https://github.com/taichikuji/trmnl-http-pets-plugin'
     learn_more_url: 'https://github.com/taichikuji/trmnl-http-pets-plugin/tree/main/TRMNL#setup'
 taichikuji-trmnl-arc-raiders-plugin:
@@ -8507,7 +8509,7 @@ taichikuji-trmnl-frank-energie-plugin:
     zip_url: 'https://github.com/taichikuji/trmnl-frank-energie-plugin/archive/refs/heads/main.zip'
     zip_entry_path: trmnl-frank-energie-plugin-main/TRMNL/src
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/6s6apzw3f7iny7m3betk4j9r436q'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/lt7d30u5is18rtwr830ky36rz4qt'
   screenshot_url: 'https://raw.githubusercontent.com/taichikuji/trmnl-frank-energie-plugin/main/TRMNL/media/preview_full.webp'
   license: MIT
   byos:
@@ -8520,9 +8522,9 @@ taichikuji-trmnl-frank-energie-plugin:
     github: taichikuji
   funding: {  }
   author_bio:
-    description: 'Created by Ivan Perez. This plugin is for Dutch residents using Frank Energie who want to monitor real-time electricity and gas prices on their TRMNL device.'
+    description: "See Frank Energie electricity and gas prices on your TRMNL. Follow hourly electricity prices and daily gas prices, including the current all-in rate, daily average, lowest and highest rates, and an easy-to-read price chart. <br/><br/> The electricity chart highlights the current hour, making it easier to see when power is relatively expensive or cheap. Switch between electricity and gas in the settings to focus on the resource you use most. Prices are shown in euros per kWh or cubic metre, using Frank Energie's public market feed. <br/><br/> No Frank Energie login or personal API key is required. Created by Ivan Perez."
     category: 'environment,finance'
-    learn_more_url: 'https://discordid.taichikuji.org/discord'
+    learn_more_url: 'https://github.com/taichikuji/trmnl-frank-energie-plugin/tree/main/TRMNL#setup'
     github_url: 'https://github.com/taichikuji/trmnl-frank-energie-plugin'
 taichikuji-trmnl-gotchi:
   name: TRMNLGotchi
@@ -8532,7 +8534,7 @@ taichikuji-trmnl-gotchi:
     zip_url: 'https://github.com/taichikuji/trmnl-tamagotchi-plugin/archive/refs/heads/main.zip'
     zip_entry_path: trmnl-tamagotchi-plugin-main/TRMNL
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/8qvn4puhggffmzljh3w8zw5yo38g'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/0u7fu8lws55myh18biuguo5newei'
   screenshot_url: 'https://raw.githubusercontent.com/taichikuji/trmnl-tamagotchi-plugin/main/TRMNL/media/preview_full.webp'
   license: NOASSERTION
   byos:
@@ -8546,7 +8548,7 @@ taichikuji-trmnl-gotchi:
   funding: {  }
   author_bio:
     category: 'games,life'
-    description: 'TRMNLGotchi is a low-maintenance virtual pet for your TRMNL, created by Ivan Perez!<br/>Unofficial fan project, unaffiliated with BANDAI or Bandai Namco; Tamagotchi is a BANDAI trademark.'
+    description: 'Raise a retro virtual pet on your TRMNL with TRMNLGotchi. Inspired by the first two generations of handheld virtual pets, your character hatches, eats, plays, sleeps, grows and evolves based on its care history. <br/><br/> An automatic caretaker handles the day-to-day routine, so you can enjoy watching your pet without constant button presses or a separate phone app. Food, happiness, age, evolution stage and generation are shown on the screen. <br/><br/> Each installation keeps its own saved progress, and sleep follows your TRMNL account time zone. <br/><br/> No external account or API key is required. TRMNLGotchi is an unofficial fan project created by Ivan Perez, not affiliated with BANDAI or Bandai Namco. Tamagotchi is a trademark of BANDAI Co., Ltd.'
     github_url: 'https://github.com/taichikuji/trmnl-tamagotchi-plugin'
     learn_more_url: 'https://github.com/taichikuji/trmnl-tamagotchi-plugin/tree/main/TRMNL#setup'
 taichikuji-trmnl-laliga-plugin:
@@ -8557,7 +8559,7 @@ taichikuji-trmnl-laliga-plugin:
     zip_url: 'https://github.com/taichikuji/trmnl-laliga-plugin/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/5co0wz1pgqjvepu04bl81wihbh2c'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/wnjwpamncqt0hgcnedz95968a6kv'
   screenshot_url: 'https://github.com/taichikuji/trmnl-laliga-plugin/raw/main/TRMNL/media/preview_full.webp'
   license: MIT
   byos:
@@ -8570,9 +8572,9 @@ taichikuji-trmnl-laliga-plugin:
     github: taichikuji
   funding: {  }
   author_bio:
-    description: 'Created by Ivan Perez. This plugin is for monitoring La Liga internet blockades on your TRMNL device.'
-    category: news
-    learn_more_url: 'https://discordid.taichikuji.org/discord'
+    description: "Is football-related IP blocking active in Spain? ¿Hay ahora fútbol? displays a clear yes or no on your TRMNL, based on the public signal provided by hayahora.futbol. During periods of blocking, it also shows the number of IP addresses reported by that signal. <br/><br/> This is not a live football score, fixture calendar or proof that a match is currently being played. It is an indicator of internet blocking associated with Spanish football broadcasting. <br/><br/> The data is fetched through Google's public DNS resolver and refreshes every 15 minutes. <br/><br/> Choose Spanish or English for the interface. No login, API key or external service account is required. Created by Ivan Perez to make this otherwise invisible network status easy to check."
+    category: 'news,sports'
+    learn_more_url: 'https://github.com/taichikuji/trmnl-laliga-plugin/tree/main/TRMNL#setup'
     github_url: 'https://github.com/taichikuji/trmnl-laliga-plugin'
 taichikuji-trmnl-tmb-plugin:
   name: 'TMB Metro Alerts'
@@ -8607,7 +8609,7 @@ taichikuji-trmnl-yahoo-finances-plugin:
     zip_url: 'https://github.com/taichikuji/trmnl-yahoo-finances-plugin/archive/refs/heads/main.zip'
     zip_entry_path: null
     version: main
-  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/ze5dz66kce3crdkj4m14ms8ivnlt'
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/zsy5bicab36ahsp2jxrulye5tmwh'
   screenshot_url: 'https://raw.githubusercontent.com/taichikuji/trmnl-yahoo-finances-plugin/main/TRMNL/media/preview_full.webp'
   license: MIT
   byos:
@@ -8620,10 +8622,10 @@ taichikuji-trmnl-yahoo-finances-plugin:
     github: taichikuji
   funding: {  }
   author_bio:
-    category: finance
+    category: 'finance,analytics'
     github_url: 'https://github.com/taichikuji/trmnl-yahoo-finances-plugin'
     learn_more_url: 'https://github.com/taichikuji/trmnl-yahoo-finances-plugin/tree/main/TRMNL#setup'
-    description: 'STONKS brings Yahoo Finance charts to your TRMNL. Track stocks, ETFs, indices, forex and crypto with customizable charts and rotating symbols. No market-data API key required; quotes may be delayed.'
+    description: "Follow stocks, ETFs, market indices, currency pairs and crypto on your TRMNL with STONKS. It displays prices and historical charts from Yahoo Finance, using one or more symbols you choose. Track a single ticker or rotate through your list on each refresh. <br/><br/> Choose line, OHLC bar or candlestick charts, adjust the date range and optionally show volume, grid lines and a return baseline. You can also choose a supported display currency and language. <br/><br/> Common symbols include NTNX, IWDA.AS, VWCE.DE, BTC-USD and EURUSD=X; Yahoo's exact symbol format matters, so look up the instrument before entering it. <br/><br/> No market-data API key is needed. Quotes can be delayed and coverage depends on Yahoo Finance. Created by Ivan Perez."
 tanzeel159-design-drill-deck:
   name: 'Design Drill Deck'
   trmnlp:
