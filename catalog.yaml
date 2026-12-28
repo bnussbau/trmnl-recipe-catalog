@@ -6309,6 +6309,30 @@ njyjn-trmnl-have-haze-not:
     description: 'Air quality for all five of Singapore''s NEA reporting regions, drawn as a halftone map of the island. Shows the reading for your region with the pollutant driving it, a 24-hour PM2.5 forecast, and where Singapore sits among neighbouring cities (on the TRMNL X, including the Sumatran and Bornean haze sources). Pick your scale: US AQI, NEA PSI, or raw PM2.5. Measurements from <a href="https://data.gov.sg/datasets/d_fe37906a0182569d891506e815e819b7/view" class="underline" target="_blank">NEA via data.gov.sg</a>, forecast from <a href="https://open-meteo.com/en/docs/air-quality-api" class="underline" target="_blank">Open-Meteo</a>. Works with no account at all; add a free <a href="https://aqicn.org/data-platform/token/" class="underline" target="_blank">aqicn.org token</a> and the US AQI matches their site exactly. Questions or bugs: <a href="https://github.com/njyjn/trmnl-have-haze-not/issues" class="underline" target="_blank">open an issue on GitHub</a>.'
     github_url: 'https://github.com/njyjn/trmnl-have-haze-not'
     learn_more_url: 'https://www.haze.gov.sg/'
+ogabrielluiz-trmnl-radar-de-voos:
+  name: 'Radar de voos'
+  trmnlp:
+    repo: 'https://github.com/ogabrielluiz/trmnl-radar-de-voos'
+    zip_url: 'https://github.com/ogabrielluiz/trmnl-radar-de-voos/archive/refs/heads/main.zip'
+    zip_entry_path: null
+    version: main
+  logo_url: null
+  screenshot_url: 'https://raw.githubusercontent.com/ogabrielluiz/trmnl-radar-de-voos/main/docs/radar.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.47.0
+      renderer: null
+  author:
+    github: ogabrielluiz
+  funding: {  }
+  author_bio:
+    description: 'The closest aircraft to you, its airline, and the cities and airports it flies between. In Brazilian Portuguese and metric units. Based on Overhead Flight Tracker by Barrett Woodside, rewritten in JavaScript, so it needs no Python transform provider. Positions come from ADSB.lol, with no API key. Routes come from the daily flight lists of ANAC, the Brazilian aviation agency, so they only cover flights within, to and from Brazil. They need a second recipe with the Webhook strategy, as the README explains.'
+    category: travel
+    github_url: 'https://github.com/ogabrielluiz/trmnl-radar-de-voos'
+    learn_more_url: 'https://github.com/ogabrielluiz/trmnl-radar-de-voos#readme'
 oneill9-trmnl-in-season:
   name: 'In Season'
   trmnlp:
