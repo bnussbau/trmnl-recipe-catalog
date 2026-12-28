@@ -1076,6 +1076,152 @@ beeb-trmnl-meteoswiss:
     description: 'Detailed MeteoSwiss forecast charts for a Swiss location. All layouts are supported, the quadrant shows temperature and precipitation only. Weather data provided by MeteoSwiss.'
     github_url: 'https://github.com/beeb/trmnl-meteoswiss'
     learn_more_url: 'https://www.meteoswiss.admin.ch/'
+benjaminherrin-calendar:
+  name: Calendar (iCal links)
+  trmnlp:
+    repo: https://github.com/benjaminherrin/TRMNL_Plugins
+    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/calendar.zip
+    zip_entry_path: null
+    version: latest
+  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/calendar.png
+  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/calendar.webp
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.52.2
+      renderer: null
+  author:
+    github: benjaminherrin
+    name: benjaminherrin
+  funding: {}
+  author_bio:
+    category: calendar
+    description: Today's events from one or more iCloud, Outlook or other ICS links, and the coming days if wanted. Needs LaraPaper's transforms (TRANSFORM_PROVIDER).
+    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
+    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Calendar
+benjaminherrin-crowdstrike:
+  name: CrowdStrike Status
+  trmnlp:
+    repo: https://github.com/benjaminherrin/TRMNL_Plugins
+    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/crowdstrike.zip
+    zip_entry_path: null
+    version: latest
+  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/crowdstrike.png
+  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/crowdstrike.webp
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.52.2
+      renderer: null
+  author:
+    github: benjaminherrin
+    name: benjaminherrin
+  funding: {}
+  author_bio:
+    description: CrowdStrike Falcon hosts, sensors and alerts. Needs a read-only Falcon API client and LaraPaper's transforms (TRANSFORM_PROVIDER).
+    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
+    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/CrowdStrike
+benjaminherrin-tessie:
+  name: Tessie Car Status
+  trmnlp:
+    repo: https://github.com/benjaminherrin/TRMNL_Plugins
+    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/tessie.zip
+    zip_entry_path: null
+    version: latest
+  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/tessie.png
+  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/tessie.webp
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.52.2
+      renderer: null
+  author:
+    github: benjaminherrin
+    name: benjaminherrin
+  funding: {}
+  author_bio:
+    category: travel,personal
+    description: A Tesla's battery, charging, locks, climate, location and last drive. Needs a Tessie account and access token.
+    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
+    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Tessie
+benjaminherrin-text:
+  name: Text (Markdown)
+  trmnlp:
+    repo: https://github.com/benjaminherrin/TRMNL_Plugins
+    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/text.zip
+    zip_entry_path: null
+    version: latest
+  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/text.png
+  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/text.webp
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.52.2
+      renderer: null
+  author:
+    github: benjaminherrin
+    name: benjaminherrin
+  funding: {}
+  author_bio:
+    description: Markdown typed into the plugin's settings, sized to fill the screen.
+    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
+    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Text
+benjaminherrin-weather:
+  name: Weather (Open-Meteo)
+  trmnlp:
+    repo: https://github.com/benjaminherrin/TRMNL_Plugins
+    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/weather.zip
+    zip_entry_path: null
+    version: latest
+  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/weather.png
+  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/weather.webp
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.52.2
+      renderer: null
+  author:
+    github: benjaminherrin
+    name: benjaminherrin
+  funding: {}
+  author_bio:
+    description: The weather now, the next 12 hours, the week, US alerts and US radar, without an account or key. Needs LaraPaper's transforms (TRANSFORM_PROVIDER).
+    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
+    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Weather
+benjaminherrin-weather-webhook:
+  name: Weather (WeatherKit)
+  trmnlp:
+    repo: https://github.com/benjaminherrin/TRMNL_Plugins
+    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/weather-webhook.zip
+    zip_entry_path: null
+    version: latest
+  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/weather.png
+  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/weather-webhook.webp
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.52.2
+      renderer: null
+  author:
+    github: benjaminherrin
+    name: benjaminherrin
+  funding: {}
+  author_bio:
+    description: Apple's WeatherKit forecast, sent by a script. Needs an Apple Developer membership and a computer to run the script.
+    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
+    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Weather#weather-weatherkit-setup
 benliong-trmnl-octopus-agile:
   name: 'Octopus Agile 24h'
   trmnlp:
