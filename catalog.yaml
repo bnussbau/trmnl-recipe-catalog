@@ -1077,151 +1077,157 @@ beeb-trmnl-meteoswiss:
     github_url: 'https://github.com/beeb/trmnl-meteoswiss'
     learn_more_url: 'https://www.meteoswiss.admin.ch/'
 benjaminherrin-calendar:
-  name: Calendar (iCal links)
+  name: 'Calendar (iCal links)'
   trmnlp:
-    repo: https://github.com/benjaminherrin/TRMNL_Plugins
-    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/calendar.zip
+    id: null
+    repo: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    zip_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/calendar.zip'
     zip_entry_path: null
     version: latest
-  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/calendar.png
-  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/calendar.webp
+  logo_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/calendar.png'
+  screenshot_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/calendar.webp'
   license: MIT
   byos:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: 0.52.2
+      min_version: 0.51.0
       renderer: null
   author:
     github: benjaminherrin
     name: benjaminherrin
-  funding: {}
+  funding: {  }
   author_bio:
     category: calendar
-    description: Today's events from one or more iCloud, Outlook or other ICS links, and the coming days if wanted. Needs LaraPaper's transforms (TRANSFORM_PROVIDER).
-    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
-    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Calendar
+    description: "Today's events from one or more iCloud, Outlook or other ICS links, and the coming days if wanted. Needs LaraPaper's transforms (TRANSFORM_PROVIDER)."
+    github_url: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    learn_more_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Calendar'
 benjaminherrin-crowdstrike:
-  name: CrowdStrike Status
+  name: 'CrowdStrike Status'
   trmnlp:
-    repo: https://github.com/benjaminherrin/TRMNL_Plugins
-    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/crowdstrike.zip
+    id: null
+    repo: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    zip_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/crowdstrike.zip'
     zip_entry_path: null
     version: latest
-  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/crowdstrike.png
-  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/crowdstrike.webp
+  logo_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/crowdstrike.png'
+  screenshot_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/crowdstrike.webp'
   license: MIT
   byos:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: 0.52.2
+      min_version: 0.51.0
       renderer: null
   author:
     github: benjaminherrin
     name: benjaminherrin
-  funding: {}
+  funding: {  }
   author_bio:
-    description: CrowdStrike Falcon hosts, sensors and alerts. Needs a read-only Falcon API client and LaraPaper's transforms (TRANSFORM_PROVIDER).
-    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
-    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/CrowdStrike
+    description: "CrowdStrike Falcon hosts, sensors and alerts. Needs a read-only Falcon API client and LaraPaper's transforms (TRANSFORM_PROVIDER)."
+    github_url: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    learn_more_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/wiki/CrowdStrike'
 benjaminherrin-tessie:
-  name: Tessie Car Status
+  name: 'Tessie Car Status'
   trmnlp:
-    repo: https://github.com/benjaminherrin/TRMNL_Plugins
-    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/tessie.zip
+    id: null
+    repo: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    zip_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/tessie.zip'
     zip_entry_path: null
     version: latest
-  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/tessie.png
-  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/tessie.webp
+  logo_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/tessie.png'
+  screenshot_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/tessie.webp'
   license: MIT
   byos:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: 0.52.2
+      min_version: 0.51.0
       renderer: null
   author:
     github: benjaminherrin
     name: benjaminherrin
-  funding: {}
+  funding: {  }
   author_bio:
-    category: travel,personal
-    description: A Tesla's battery, charging, locks, climate, location and last drive. Needs a Tessie account and access token.
-    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
-    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Tessie
+    category: 'travel,personal'
+    description: "A Tesla's battery, charging, locks, climate, location and last drive. Needs a Tessie account and access token."
+    github_url: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    learn_more_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Tessie'
 benjaminherrin-text:
-  name: Text (Markdown)
+  name: 'Text (Markdown)'
   trmnlp:
-    repo: https://github.com/benjaminherrin/TRMNL_Plugins
-    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/text.zip
+    id: null
+    repo: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    zip_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/text.zip'
     zip_entry_path: null
     version: latest
-  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/text.png
-  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/text.webp
+  logo_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/text.png'
+  screenshot_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/text.webp'
   license: MIT
   byos:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: 0.52.2
+      min_version: 0.51.0
       renderer: null
   author:
     github: benjaminherrin
     name: benjaminherrin
-  funding: {}
+  funding: {  }
   author_bio:
-    description: Markdown typed into the plugin's settings, sized to fill the screen.
-    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
-    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Text
+    description: "Markdown typed into the plugin's settings, sized to fill the screen."
+    github_url: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    learn_more_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Text'
 benjaminherrin-weather:
-  name: Weather (Open-Meteo)
+  name: 'Weather (Open-Meteo)'
   trmnlp:
-    repo: https://github.com/benjaminherrin/TRMNL_Plugins
-    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/weather.zip
+    id: null
+    repo: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    zip_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/weather.zip'
     zip_entry_path: null
     version: latest
-  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/weather.png
-  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/weather.webp
+  logo_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/weather.png'
+  screenshot_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/weather.webp'
   license: MIT
   byos:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: 0.52.2
+      min_version: 0.51.0
       renderer: null
   author:
     github: benjaminherrin
     name: benjaminherrin
-  funding: {}
+  funding: {  }
   author_bio:
-    description: The weather now, the next 12 hours, the week, US alerts and US radar, without an account or key. Needs LaraPaper's transforms (TRANSFORM_PROVIDER).
-    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
-    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Weather
+    description: "The weather now, the next 12 hours, the week, US alerts and US radar, without an account or key. Needs LaraPaper's transforms (TRANSFORM_PROVIDER)."
+    github_url: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    learn_more_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Weather'
 benjaminherrin-weather-webhook:
-  name: Weather (WeatherKit)
+  name: 'Weather (WeatherKit)'
   trmnlp:
-    repo: https://github.com/benjaminherrin/TRMNL_Plugins
-    zip_url: https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/weather-webhook.zip
+    id: null
+    repo: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    zip_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/releases/latest/download/weather-webhook.zip'
     zip_entry_path: null
     version: latest
-  logo_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/weather.png
-  screenshot_url: https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/weather-webhook.webp
+  logo_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/logos/weather.png'
+  screenshot_url: 'https://raw.githubusercontent.com/benjaminherrin/TRMNL_Plugins/main/previews/weather-webhook.webp'
   license: MIT
   byos:
     byos_laravel:
       compatibility: true
       compatibility_note: null
-      min_version: 0.52.2
+      min_version: 0.51.0
       renderer: null
   author:
     github: benjaminherrin
     name: benjaminherrin
-  funding: {}
+  funding: {  }
   author_bio:
-    description: Apple's WeatherKit forecast, sent by a script. Needs an Apple Developer membership and a computer to run the script.
-    github_url: https://github.com/benjaminherrin/TRMNL_Plugins
-    learn_more_url: https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Weather#weather-weatherkit-setup
+    description: "Apple's WeatherKit forecast, sent by a script. Needs an Apple Developer membership and a computer to run the script."
+    github_url: 'https://github.com/benjaminherrin/TRMNL_Plugins'
+    learn_more_url: 'https://github.com/benjaminherrin/TRMNL_Plugins/wiki/Weather#weather-weatherkit-setup'
 benliong-trmnl-octopus-agile:
   name: 'Octopus Agile 24h'
   trmnlp:
@@ -2545,6 +2551,31 @@ charlesbine-openrouter-drops:
     description: 'Browse OpenRouter models by newest listing, blended token cost or context size. Filter by model type and listing age, and choose an input/output mix. No API key required. Prices are catalog rates, not a total usage quote. Report bugs, request features or contribute a pull request on GitHub.'
     github_url: 'https://github.com/metaember/trmnl-plugins/tree/main/openrouter-drops'
     learn_more_url: 'https://github.com/metaember/trmnl-plugins/blob/main/openrouter-drops/README.md'
+charlesbine-openrouter-spend:
+  name: 'OpenRouter Spend'
+  trmnlp:
+    id: 539187
+    repo: 'https://github.com/charlesbine/trmnl-plugins'
+    zip_url: 'https://github.com/charlesbine/trmnl-plugins/archive/refs/heads/main.zip'
+    zip_entry_path: trmnl-plugins-main/openrouter-spend
+    version: main
+  logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/swhorol1n0xki19dgyx2h9eheqih'
+  screenshot_url: 'https://raw.githubusercontent.com/charlesbine/trmnl-plugins/main/openrouter-spend/images/full.png'
+  license: MIT
+  byos:
+    byos_laravel:
+      compatibility: true
+      compatibility_note: null
+      min_version: 0.51.0
+      renderer: null
+  author:
+    github: charlesbine
+  funding: {  }
+  author_bio:
+    category: programming
+    description: 'Track OpenRouter spend and key budgets on your TRMNL. Use a regular API key to see spending today, this week, this month, and across the lifetime of the key. Add up to six regular keys to compare projects and see how much budget each has left. An optional OpenRouter Management key enables historical charts for spending, token counts, and requests. Choose an overview or break down activity by model, key, or token type. Charts support daily and weekly grouping for 7, 14, or 30 completed UTC days. Enter demo in the regular key field to explore the views with sample data. TRMNL polls OpenRouter directly on refresh. Source and support are available on GitHub.'
+    github_url: 'https://github.com/metaember/trmnl-plugins/tree/main/openrouter-spend'
+    learn_more_url: 'https://github.com/metaember/trmnl-plugins/blob/main/openrouter-spend/README.md'
 charlesbine-space-terminal:
   name: 'Space Terminal'
   trmnlp:
@@ -8403,7 +8434,7 @@ sun-10-print:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/z1g1ekh3vzu7f5cj5nmn8awhgk91'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/10-print.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
@@ -8431,7 +8462,7 @@ sun-danbooru-gallery:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/uzv7xs4hxtwwoiir5v1zspyjby7p'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/danbooru-gallery.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
@@ -8460,7 +8491,7 @@ sun-defas-departures:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/3ckfjxro0otxn4ssvdrvxstag4zv'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/defas-departures.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
@@ -8489,7 +8520,7 @@ sun-film-guide:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/1l307xn4v255wn15gprypuv6wxy6'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/media/branch/main/previews/german-film-guide.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
@@ -8518,7 +8549,7 @@ sun-government-alerts:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/rcl2cfhspykpri41psizkge9o2i9'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/government-alerts.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
@@ -8547,7 +8578,7 @@ sun-toki-pona:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/7n86h1msiftd6joddi31r80yqqoz'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/media/branch/main/previews/random-toki-pona-word.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
@@ -8576,7 +8607,7 @@ sun-weather-graph:
     zip_entry_path: null
     version: main
   logo_url: 'https://trmnl-public.s3.us-east-2.amazonaws.com/90lk3vad2tzx2vfnt3b6jqnpdsqr'
-  screenshot_url: 'https://forgejo.sny.sh/sun/TRMNL/media/branch/main/previews/temperature-graph.png'
+  screenshot_url: null
   license: Unlicense
   byos:
     byos_laravel:
